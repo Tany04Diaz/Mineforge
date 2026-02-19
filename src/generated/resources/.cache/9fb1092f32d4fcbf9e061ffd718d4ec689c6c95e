@@ -1,0 +1,7 @@
+// 1.21.1	2026-02-16T16:26:09.5690641	Recipes
+ba95d29c1713973f68ed8626d725dd3cad9259c8 data/mineforge/advancement/recipes/misc/crucible_copper.json
+626bf71f70354a87e1fd3511db63812a6ccb84f4 data/mineforge/advancement/recipes/misc/crucible_gold.json
+77d14292e0377b28c7f77e41611b7fcfb696655b data/mineforge/advancement/recipes/misc/crucible_iron.json
+f1be62662a226a6ce1a1d30d6b1549b616559f6d data/mineforge/recipe/crucible_copper.json
+2aecf2115d7305ebb0f901cdfd85b5c2eab5574b data/mineforge/recipe/crucible_gold.json
+043cc8cc1b34d54cabfb58d1ac77fe0c01983f36 data/mineforge/recipe/crucible_iron.json

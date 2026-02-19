@@ -1,0 +1,17 @@
+{
+  "item.mineforge.graphite": "Graphite",
+  "item.mineforge.esteatite_fragment": "Esteatite fragment",
+  "item.mineforge.iron_powder": "Iron powder",
+  "item.mineforge.copper_powder": "Copper powder",
+  "item.mineforge.gold_powder": "Gold powder",
+  "item.mineforge.crucible":"Crucible",
+  "item.mineforge.crucible_iron":"Crucible with iron powder",
+  "item.mineforge.crucible_copper":"Crucible with copper powder",
+  "item.mineforge.crucible_gold":"Crucible with gold powder",
+
+
+  "block.mineforge.esteatite_block": "Esteatita",
+
+  "creativetab.mineforge.graphite.items": "MineForge Items",
+  "creativetab.mineforge.graphite.blocks": "MineForge Blocks"
+}

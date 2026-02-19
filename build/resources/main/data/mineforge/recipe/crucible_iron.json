@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "mineforge:crucible"
+    },
+    "P": {
+      "item": "mineforge:iron_powder"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PPP",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mineforge:crucible_iron"
+  }
+}
